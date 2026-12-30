@@ -54,7 +54,7 @@ Pretrained-
   
 - ✅ Custom CNN
 
-All models were fine-tuned using **ImageNet pre-trained weights** and modified to output predictions for **20 classes**.
+All models were fine-tuned using **ImageNet pre-trained weights** and modified to output predictions for **20 classes**. All images are resized before training. The data is split from the raw images, and augmentation (used for VGG19 and EfficientNet-B3) is applied only to the training set in new notebooks.
 
 ---
 
