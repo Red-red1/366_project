@@ -3,7 +3,7 @@
 This project presents a deep learning solution for identifying **20 common fish species** found in local markets across Bangladesh. Using high-resolution smartphone images collected from these markets, we trained and evaluated CNN-based models such as **ResNet** for multi-class fish classification. I later revised and re-ran the experiments on my own. That individual work is in the cse366-project folder; the other files are from the original group project.
 ## 📁 Dataset Overview
 
-The dataset contains a total of **50,000 images**, split into **26,950 raw images** and **23,050 augmented images** across 20 species. **This project uses only the raw images** to preserve the integrity of real-world visuals without synthetic alterations.
+The dataset contains a total of **50,000 images**, split into **26,950 raw images** and **23,050 augmented images** across 20 species. 
 
 ### 🔹 Source
 
@@ -11,7 +11,6 @@ The dataset contains a total of **50,000 images**, split into **26,950 raw image
 - 📂 **Main Folder after extraction**: `Fish Data/`
 - 📄 Each subfolder = 1 fish species
 
-> 💡 No preprocessing or normalization was applied to the raw dataset before training.
 
 ---
 
