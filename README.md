@@ -1,6 +1,6 @@
 # 🐟 Fish Species Identification (Bangladesh)
 
-This project presents a deep learning solution for identifying **20 common fish species** found in local markets across Bangladesh. Using high-resolution smartphone images collected from these markets, we trained and evaluated CNN-based models such as **ResNet** for multi-class fish classification. But after that I individually do some changes and then again run same models.
+This project presents a deep learning solution for identifying **20 common fish species** found in local markets across Bangladesh. Using high-resolution smartphone images collected from these markets, we trained and evaluated CNN-based models such as **ResNet** for multi-class fish classification. But after that I individually do some changes and then again run same models which I saved in a folder called "366-project".
 
 ---
 
